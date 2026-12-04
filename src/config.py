@@ -17,5 +17,5 @@ MODEL_PARAMS = {
 }
 
 # Quality gates enforced by the tests (and therefore by CI)
-MIN_ACCURACY = 0.93
+MIN_ACCURACY = 0.94
 MIN_RECALL = 0.90  # recall on the malignant class matters most in this domain
