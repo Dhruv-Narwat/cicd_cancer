@@ -25,7 +25,7 @@ def test_malignant_recall(trained):
 def test_data_shape():
     X, y, feature_names, target_names = load_data()
     assert X.shape == (569, 30)
-    assert len(y) == 568
+    assert len(y) == 569
     assert len(feature_names) == 30
     assert len(target_names) == 2
 
